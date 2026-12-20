@@ -2,6 +2,8 @@
 
 ## 0.3.1 · Unreleased
 
+- Document the roles of desklemur-dev and OpenAI Codex in the
+  [acknowledgments](README.md#acknowledgments).
 - Use the application's pinned llama.cpp v1.2.0 for the
   [coverage table](README.md#llamacpp-coverage) and CPU validation.
 - Add Beam, Bienenelfe1 (including Kolibri1), Domyn Edge, Flint,

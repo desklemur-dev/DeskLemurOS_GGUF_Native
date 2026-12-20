@@ -300,12 +300,17 @@ tokenizer, then load the result with a compatible GGUF runtime. Record the
 source revision, runtime build, prompt, and sampling settings when reporting
 output differences. A successful file write alone does not establish inference quality.
 
-## Contributors and license
+## Acknowledgments
 
-[desklemur-dev](https://github.com/desklemur-dev) leads the project and
-defines the architecture and validation criteria.
-[OpenAI Codex](https://github.com/codex) assisted with the Rust implementation,
-tests and documentation. See [contributions and attribution](CONTRIBUTION.md).
+**[desklemur-dev](https://github.com/desklemur-dev)** leads project design,
+defines validation criteria and approves changes.
+
+**[OpenAI Codex](https://github.com/codex)** assisted with the Rust checkpoint
+readers, tensor mappings, tokenizer import, GGUF writer, tests and documentation.
+
+See [contributions and attribution](CONTRIBUTION.md) for details.
+
+## License
 
 The converter is released under the [MIT License](LICENSE). The desktop app
 and any model assets are distributed separately. Dependency information is
