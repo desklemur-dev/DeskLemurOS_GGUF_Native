@@ -5,7 +5,7 @@
 | Participant | Contributions |
 | --- | --- |
 | Project owner [desklemur-dev](https://github.com/desklemur-dev) | Project direction, architecture and portability requirements, choice of source formats, model validation criteria, and MIT licensing decision. |
-| OpenAI Codex | AI-assisted development of the Rust checkpoint readers, tensor mappings, tokenizer import, Q8_0 writer, CLI, test cases, and documentation. |
+| [OpenAI Codex](https://github.com/codex) | AI-assisted development of the Rust checkpoint readers, tensor mappings, tokenizer import, Q8_0 writer, CLI, test cases, and documentation. |
 
 ## Contributing
 

@@ -302,8 +302,10 @@ output differences. A successful file write alone does not establish inference q
 
 ## Contributors and license
 
-**desklemur-dev** leads the project. **OpenAI Codex** provided AI-assisted
-implementation and documentation. See [contributions and attribution](CONTRIBUTION.md).
+[desklemur-dev](https://github.com/desklemur-dev) leads the project and
+defines the architecture and validation criteria.
+[OpenAI Codex](https://github.com/codex) assisted with the Rust implementation,
+tests and documentation. See [contributions and attribution](CONTRIBUTION.md).
 
 The converter is released under the [MIT License](LICENSE). The desktop app
 and any model assets are distributed separately. Dependency information is
